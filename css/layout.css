@@ -1,0 +1,179 @@
+* {
+    box-sizing: border-box;
+}
+
+html,
+body {
+    width: 100%;
+    height: 100%;
+    margin: 0;
+}
+
+body {
+    font-family: 'Open Sans', sans-serif;
+    color: #fff;
+    background: #222;
+}
+
+a {
+    display: inline-block;
+    padding: 10px;
+    color: currentColor;
+    text-decoration: none;
+    transition: color 400ms ease-in-out;
+}
+
+a:hover {
+    color: rgb(32, 192, 255);
+}
+
+.app-wrapper {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    height: 100vh;
+    min-height: 420px;
+    overflow: hidden;
+    background: #222;
+}
+
+.app-top {
+    display: flex;
+    flex: 1 1 auto;
+    min-height: 0;
+    background: #222;
+}
+
+.app-bottom {
+    display: flex;
+    flex: 0 0 94px;
+    align-items: center;
+    justify-content: space-between;
+    padding: 15px 16px;
+    color: #fff;
+    background: #303030;
+}
+
+.app-nav {
+    display: flex;
+    flex: 0 0 40px;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    width: 40px;
+    padding: 8px 0;
+    color: #fff;
+    background: #292929;
+}
+
+.app-nav a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    padding: 0;
+}
+
+
+.app-content {
+    display: flex;
+    flex: 1 1 auto;
+    flex-direction: column;
+    min-width: 0;
+    min-height: 0;
+    margin-left: 0;
+    background: #222;
+}
+
+.app-content .album {
+    display: flex;
+    flex: 0 0 auto;
+    align-items: center;
+    min-height: 267px;
+    padding: 16px;
+    background: linear-gradient(to bottom, #080808, #171717);
+}
+
+.app-content .cover {
+    display: block;
+    flex: 0 0 237px;
+    width: 237px;
+    height: 237px;
+    margin-right: 16px;
+    object-fit: cover;
+}
+
+.app-content .album-infos {
+    align-self: flex-start;
+    padding-top: 24px;
+    color: #fff;
+}
+
+.app-content .album-infos h1 {
+    margin: 0 0 24px;
+    font-size: 2.5em;
+    font-weight: 700;
+    line-height: 1.2;
+}
+
+.app-content .album-infos p {
+    margin: 0 0 10px;
+    font-size: 0.9em;
+}
+
+.app-content .tracklist {
+    flex: 1 1 auto;
+    min-height: 0;
+    margin: 0;
+    padding: 0;
+    overflow: auto;
+    list-style: none;
+    background: #222;
+}
+
+.app-content .track-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    min-height: 38px;
+    border-top: 1px solid rgba(255, 255, 255, 0.08);
+    color: #fff;
+    font-size: 0.8em;
+    transition: background-color 200ms ease, color 200ms ease;
+}
+
+.app-content .track-item:hover {
+    color: rgb(32, 192, 255);
+    cursor: pointer;
+    background: #292929;
+}
+
+.app-content .tracklist p {
+    margin: 0;
+    padding: 10px 8px;
+}
+
+
+.app-bottom .current {
+    display: flex;
+    flex: 1 1 auto;
+    align-items: center;
+    min-width: 0;
+}
+
+.app-bottom .current-cover {
+    display: block;
+    flex: 0 0 64px;
+    width: 64px;
+    height: 64px;
+    object-fit: cover;
+}
+.track {
+    font-size: 0.8em;
+    margin-left: 20px;
+}
+.author {
+    font-size: 0.8em;
+    margin-left: 20px;
+}
